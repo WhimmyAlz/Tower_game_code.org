@@ -61,8 +61,8 @@ p5.prototype.registerMethod('init', function p5PlayInit() {
   this.frameRate(DEFAULT_FRAME_RATE);
 
   this._defaultCanvasSize = {
-    width: 400,
-    height: 400
+    width: 800,
+    height: 800
   };
 
   var startDate = new Date();
