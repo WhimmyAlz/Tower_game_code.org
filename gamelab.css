@@ -430,3 +430,24 @@
 #studio-space-button:focus {
   outline: 0;
 }
+
+/* Center and enlarge the Game Lab game */
+#divGameLab {
+  margin-left: auto !important;
+  margin-right: auto !important;
+  transform: scale(2);
+  transform-origin: top center;
+}
+
+/* Center the game container */
+#visualizationOverlay {
+  margin-left: auto;
+  margin-right: auto;
+}
+
+/* Center the overall page content */
+body {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
