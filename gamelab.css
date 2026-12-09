@@ -430,24 +430,3 @@
 #studio-space-button:focus {
   outline: 0;
 }
-
-
-/* Center the Game Lab display */
-#divGameLab {
-  margin-left: auto !important;
-  margin-right: auto !important;
-  width: fit-content !important;
-  transform: scale(2);
-  transform-origin: top center;
-}
-
-/* Center its parent container */
-#visualization {
-  display: flex !important;
-  justify-content: center !important;
-}
-
-/* Prevent unwanted horizontal overflow */
-body {
-  overflow-x: hidden;
-}
