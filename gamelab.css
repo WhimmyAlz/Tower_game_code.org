@@ -431,23 +431,23 @@
   outline: 0;
 }
 
-/* Center and enlarge the Game Lab game */
+
+/* Center the Game Lab display */
 #divGameLab {
   margin-left: auto !important;
   margin-right: auto !important;
+  width: fit-content !important;
   transform: scale(2);
   transform-origin: top center;
 }
 
-/* Center the game container */
-#visualizationOverlay {
-  margin-left: auto;
-  margin-right: auto;
+/* Center its parent container */
+#visualization {
+  display: flex !important;
+  justify-content: center !important;
 }
 
-/* Center the overall page content */
+/* Prevent unwanted horizontal overflow */
 body {
-  display: flex;
-  flex-direction: column;
-  align-items: center;
+  overflow-x: hidden;
 }
